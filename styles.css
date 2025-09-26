@@ -1,0 +1,145 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #FFFFFF; }
+
+.root {
+    position: relative;
+    width: 1512px;
+    height: 982px;
+    background: #FFFFFF;
+    margin: 0 auto;
+}
+
+.left-panel {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 743px;
+    height: 982px;
+    background: #FF196A;
+    border-top-right-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.headline {
+    position: absolute;
+    left: 60px;
+    top: 308px;
+    width: 733px;
+    height: 252px;
+    margin: 0;
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 50px;
+    line-height: calc(1.5000000859998297em);
+}
+
+.rocket {
+    position: absolute;
+    left: 334px;
+    top: 213px;
+    width: 621px;
+    height: 689px;
+    object-fit: cover;
+}
+
+.input {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 13px;
+    padding: 16px;
+    background: #F8FFE1;
+    border-radius: 30px;
+    width: 461px;
+    height: 72px;
+}
+
+.input-fullname { left: 886px; top: 213px; }
+.input-email { left: 886px; top: 320px; }
+.input-password { left: 886px; top: 427px; }
+
+.input-icon {
+    width: 40px;
+    height: 40px;
+    background: #FFA9A9;
+    border-radius: 8px;
+}
+
+.input-label {
+    color: #000000;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.5em;
+}
+
+.primary-btn {
+    position: absolute;
+    left: 886px;
+    top: 565px;
+    width: 461px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 16px;
+    background: #7478E9;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-text {
+    position: static;
+    width: auto;
+    height: auto;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.5em;
+}
+
+.login-hint {
+    position: absolute;
+    left: 965px;
+    top: 672px;
+    width: 324px;
+    height: 30px;
+    color: #000000;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.5em;
+}
+
+.or-text {
+    position: absolute;
+    left: 1104px;
+    top: 724px;
+    width: 52px;
+    height: 30px;
+    color: #000000;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+.social-wrap {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 16px;
+    width: 100px;
+    height: 92px;
+    border-radius: 20px;
+}
+.social-left { left: 1004px; top: 789px; }
+.social-right { left: 1131px; top: 789px; }
+
+.social-icon { width: 60px; height: 60px; object-fit: cover; }
+
+
