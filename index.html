@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
 </head>
 <body>
     <div class="frame root" id="frame-14-3">
@@ -21,18 +22,18 @@
         <img class="rocket" src="assets/rocket.png" alt="3D space rocket">
 
         <div class="input input-fullname">
-            <div class="input-icon" aria-hidden="true"></div>
-            <span class="input-label"> Full Name</span>
+            <div class="input-icon" aria-hidden="true">👤</div>
+            <input type="text" class="input-field" placeholder="Full Name" required>
         </div>
 
         <div class="input input-email">
-            <div class="input-icon" aria-hidden="true"></div>
-            <span class="input-label">Enter Email</span>
+            <div class="input-icon" aria-hidden="true">📧</div>
+            <input type="email" class="input-field" placeholder="Enter Email" required>
         </div>
 
         <div class="input input-password">
-            <div class="input-icon" aria-hidden="true"></div>
-            <span class="input-label">Create Password</span>
+            <div class="input-icon" aria-hidden="true">🔒</div>
+            <input type="password" class="input-field" placeholder="Create Password" required>
         </div>
 
         <button class="primary-btn">
@@ -47,7 +48,7 @@
         </div>
 
         <div class="or-text">-OR-</div>
-        <div class="login-hint">Already have an account ?Login</div>
+        <div class="login-hint">Already have an account ? <a href="#" class="login-link">Login</a></div>
     </div>
 </body>
 </html>
